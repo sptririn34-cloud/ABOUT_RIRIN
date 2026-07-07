@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curriculum Vitae | Ririn</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#dff5e3;
+    padding:40px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    display:grid;
+    grid-template-columns:340px 1fr;
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+}
+
+/*==========================
+LEFT
+==========================*/
+
+.left{
+    background:linear-gradient(180deg,#0f5132,#198754,#3cb371);
+    color:white;
+    padding:35px;
+}
+
+.photo{
+    text-align:center;
+}
+
+.photo img{
+    width:190px;
+    height:190px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid white;
+}
+
+.photo h1{
+    margin-top:20px;
+    font-size:30px;
+}
+
+.photo h3{
+    font-weight:300;
+    margin-top:8px;
+}
+
+.line{
+    width:80px;
+    height:4px;
+    background:white;
+    margin:20px auto;
+    border-radius:10px;
+}
+
+.title{
+    margin-top:35px;
+    margin-bottom:15px;
+    font-size:20px;
+}
+
+.info{
+    margin-bottom:10px;
+    line-height:28px;
+}
+
+.skill{
+    margin-bottom:18px;
+}
+
+.skill span{
+    display:block;
+    margin-bottom:6px;
+}
+
+.bar{
+    background:rgba(255,255,255,.3);
+    height:10px;
+    border-radius:10px;
+}
+
+.fill{
+    background:white;
+    height:10px;
+    border-radius:10px;
+}
+
+.html{width:90%;}
+.css{width:85%;}
+.office{width:95%;}
+.team{width:90%;}
+.speaking{width:80%;}
+
+/*==========================
+RIGHT
+==========================*/
+
+.right{
+    padding:40px;
+}
+
+.section{
+    margin-bottom:35px;
+}
+
+.section h2{
+    color:#198754;
+    margin-bottom:15px;
+    border-left:6px solid #198754;
+    padding-left:12px;
+}
+
+.section p{
+    color:#555;
+    line-height:30px;
+    text-align:justify;
+}
+
+.card{
+    background:#f4fff6;
+    border-radius:15px;
+    padding:20px;
+    margin-top:18px;
+    border-left:6px solid #198754;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#198754;
+}
+
+.card small{
+    color:gray;
+}
+
+.timeline{
+    border-left:3px solid #198754;
+    padding-left:25px;
+    margin-left:10px;
+}
+
+.timeline-item{
+    margin-bottom:30px;
+    position:relative;
+}
+
+.timeline-item::before{
+    content:"";
+    position:absolute;
+    left:-34px;
+    top:4px;
+    width:14px;
+    height:14px;
+    background:#198754;
+    border-radius:50%;
+}
+
+.footer{
+    text-align:center;
+    color:#198754;
+    font-weight:bold;
+    margin-top:30px;
+}
+
+@media(max-width:900px){
+
+.container{
+grid-template-columns:1fr;
+}
+
+.left{
+text-align:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left">
+
+<div class="photo">
+
+<img src="buat uas.jpeg">
+
+<h1>Ririn</h1>
+
+<h3>Mahasiswa Manajemen</h3>
+
+<div class="line"></div>
+
+</div>
+
+<h2 class="title">📞 Kontak</h2>
+
+<div class="info">
+<p>📱 0895-3214-07013</p>
+<p>📧 sptririn34@email.com</p>
+<p>📍 Tangerang, Indonesia</p>
+</div>
+
+<h2 class="title">💻 Skill</h2>
+
+
+<div class="skill">
+<span>Microsoft Office</span>
+<div class="bar">
+<div class="fill office"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>Teamwork</span>
+<div class="bar">
+<div class="fill team"></div>
+</div>
+</div>
+
+<div class="skill">
+<span>Public Speaking</span>
+<div class="bar">
+<div class="fill speaking"></div>
+</div>
+</div>
+
+<h2 class="title">🌎 Bahasa</h2>
+
+<p>Indonesia ★★★★★</p>
+<p>English ★★★★☆</p>
+
+</div>
+
+<div class="right">
+
+<div class="section">
+
+<h2>Tentang Saya</h2>
+
+<p>
+Saya merupakan mahasiswa yang aktif, bertanggung jawab,
+mampu bekerja sama dalam tim, serta memiliki minat pada
+bidang manajemen, teknologi, dan organisasi. Saya selalu
+berusaha meningkatkan kemampuan komunikasi, kepemimpinan,
+serta kreativitas melalui berbagai kegiatan akademik maupun
+non akademik.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>Pendidikan</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Universitas Mitra Bangsa</h3>
+<small>2025 - Sekarang</small>
+<p>S1 Manajemen</p>
+</div>
+
+<div class="timeline-item">
+<h3>SMK AL-HIKMAH</h3>
+<small>2022 - 2025</small>
+<p>Jurusan DKV</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Pengalaman Organisasi</h2>
+
+<div class="card">
+
+<h3>BEM Fakultas</h3>
+
+<small>Divisi Kewirausahaan dan Inovasi</small>
+
+<p>
+Bertanggung jawab dalam membantu pelaksanaan program kerja,
+mengembangkan ide kewirausahaan mahasiswa,
+serta berkolaborasi dengan anggota divisi lainnya.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Panitia Kegiatan Kampus</h3>
+
+<small>2025</small>
+
+<p>
+Menjadi panitia dalam berbagai kegiatan kampus seperti seminar,
+podcast, dan pentas seni dengan tugas koordinasi peserta
+serta administrasi acara.
+</p>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Prestasi & Sertifikat</h2>
+
+<div class="card">
+<p>🏆 Peserta Seminar Nasional</p>
+<p>🏆 Panitia Kegiatan Kampus</p>
+<p>🏆 Relawan Kegiatan Luar Kampus</p>
+<p>🏆 Ketua Pelaksana Pentas Seni</p>
+</div>
+
+</div>
+
+<div class="footer">
+About Ririn 💚
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
